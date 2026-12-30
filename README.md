@@ -6,7 +6,7 @@
 
 ## 🚀 Data & AI Engineer | Cloud Enthusiast | Problem Solver
 
-> *Transforming raw data into actionable insights with 5+ years of expertise in cloud data engineering*
+> *Transforming raw data into actionable insights with 6+ years of expertise in cloud data engineering*
 
 ---
 

@@ -121,10 +121,10 @@ I build ETL/ELT pipelines, lakehouse solutions and streaming applications. Right
 
 ## 🏆 Awards
 
-- Client Appreciation Award, Westpac Banking Corporation
-- Shining Star Award, Capgemini
-- Best Team of the Quarter, Best Team Player, Innovation and Spot Awards
-- Certificate of Excellence
+- Client Appreciation Award - TCS
+- Shining Star Award, Best Team of the Quarter - Capgemini
+- Best Team Player, Innovation and Spot Awards - KPMG
+- Certificate of Excellence - KPMG
 
 ---
 

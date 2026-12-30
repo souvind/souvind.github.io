@@ -42,7 +42,7 @@ I build ETL/ELT pipelines, lakehouse solutions and streaming applications. Right
 ## 💼 Experience
 
 ### 🏢 KPMG | *Data Engineer*
-**Dec 2025 - Present** | *Client: Financial Services*
+**Dec 2025 - Present** | *Client: GoldmanSachs, Vanguard*
 
 - 🔧 Build end-to-end ETL pipelines for credit card billing data
 - 🤖 Create Databricks Genie agents and automate their setup and maintenance

@@ -121,9 +121,9 @@ I build ETL/ELT pipelines, lakehouse solutions and streaming applications. Right
 
 ## 🏆 Awards
 
-- Client Appreciation Award - TCS
+- Client Appreciation Award, Innovation and Spot Awards - TCS
 - Shining Star Award, Best Team of the Quarter - Capgemini
-- Best Team Player, Innovation and Spot Awards - KPMG
+- Best Team Player - KPMG
 - Certificate of Excellence - KPMG
 
 ---

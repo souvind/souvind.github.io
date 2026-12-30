@@ -69,18 +69,32 @@ I build ETL/ELT pipelines, lakehouse solutions and streaming applications. Right
 
 ## 🚀 Featured Projects
 
-### 📊 Real-time Data Pipeline
-Streaming and ETL pipeline with automated quality checks.
-**Stack:** Azure Data Factory, Databricks, PySpark, Delta Lake, Kafka
+> Client work, described without confidential details.
 
-### 🏎️ Formula One Analytics Platform
-Race data pipeline with dashboards and historical trend analysis.
-**Stack:** Python, Databricks, Power BI, Azure Synapse
+### 🚗 Vehicle Manufacturing Data Platform & Dashboards
+*Global automotive manufacturer*
 
-### 💼 Job Market Intelligence System
-Collects 10K+ job listings, processes them with Airflow and presents insights in Streamlit.
-**Stack:** Python, SQL Server, SQLite, Airflow, Streamlit
+- Designed 30+ data pipelines with PySpark, Azure Databricks and Data Factory
+- Led data lake implementation, increasing data accessibility by 50%
+- Improved data models that feed BI dashboards
+- **Stack:** Azure Databricks, PySpark, Data Factory, SQL
 
+### 💳 Credit Card Billing Analytics
+*Financial services*
+
+- Build end-to-end pipelines from source data to analytics-ready datasets
+- Define billing KPIs and apply data validation and quality checks
+- Create Databricks Genie agents for natural-language data questions
+- **Stack:** Databricks, PySpark, SQL, Genie
+
+### 🗂️ Master Data Management with AI
+*Investment management*
+
+- Built a master data management solution on Databricks
+- Brought in data from APIs and Amazon S3
+- Used Databricks Genie so users can explore data in natural language
+- Applied AI capabilities within the data workflow
+- **Stack:** Databricks, Amazon S3, APIs, Genie, AI
 ---
 
 ## 🏅 Certifications

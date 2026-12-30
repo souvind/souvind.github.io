@@ -49,7 +49,7 @@ I'm a **Microsoft and Databricks Certified Data Engineer** with extensive experi
 ## 💼 Professional Experience
 
 ### 🏢 KPMG | *Data Engineer*
-**Dec 2025 - Present** | *Client: Financial Services*
+**Dec 2025 - Present** | *Client: Goldmansachs, Vanguard*
 
 - 🔧 Build end-to-end ETL pipelines for credit card billing data
 - 🤖 Create Databricks Genie agents for natural-language data questions
@@ -66,7 +66,7 @@ I'm a **Microsoft and Databricks Certified Data Engineer** with extensive experi
 - 🤖 Implemented CI/CD pipelines for automated deployments
 
 ### 🏢 **Tata Consultancy Services** | *Data Engineer*
-**Feb 2020 - Feb 2024** | *Client: HP*
+**Feb 2020 - Feb 2024** | *Client: HP, Westpac Banking Corporation*
 - 🎯 Enhanced data quality reducing errors by 22%
 - 💡 Optimized query performance by 32%
 - 🏆 Received client appreciation for 30% cost optimization
@@ -76,11 +76,17 @@ I'm a **Microsoft and Databricks Certified Data Engineer** with extensive experi
 
 ## 🏅 Certifications
 
-- 📜 **Microsoft Certified Azure Data Engineer Associate (DP-203)**
+- 🏆 **Databricks Certified Data Engineer Professional**
 - 🏆 **Databricks Certified Data Engineer Associate**
-- ⭐ **Fundamentals of Databricks Lakehouse Platform Accreditation**
-- 🎓 **HackerRank Advanced SQL & Python Certifications**
-- 🤖 **Introduction to Generative AI by Google**
+- 🤖 **Databricks Certified Generative AI Engineer Associate**
+- ⚡ **Databricks Certified Associate Developer for Apache Spark - Python**
+- 📜 **Microsoft Certified: Azure Data Engineer Associate (DP-203)**
+- ☁️ **Microsoft Certified: Azure Fundamentals (AZ-900)**
+- 🧠 **Claude Certified Architect - Foundations**
+- ⭐ **Databricks Lakehouse Fundamentals Accreditation**
+- 🎓 **HackerRank Advanced SQL & Python (Basic) Certifications**
+- 🗄️ **SQL Bootcamp Certification**
+- 🌱 **Introduction to Generative AI by Google**
 
 ---
 

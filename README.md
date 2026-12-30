@@ -4,7 +4,7 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:souvind.souvi@gmail.com)
 [![Phone](https://img.shields.io/badge/Phone-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+919946591679)
 
-## 🚀 Data Engineer | Cloud Enthusiast | Problem Solver
+## 🚀 Data & AI Engineer | Cloud Enthusiast | Problem Solver
 
 > *Transforming raw data into actionable insights with 5+ years of expertise in cloud data engineering*
 

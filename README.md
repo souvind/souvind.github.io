@@ -1,75 +1,85 @@
-# 👋 Hello, I'm Souvind
+# 👋 Hi, I'm Souvind
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/souvind-nk)
+## Data & AI Engineer | Azure · Databricks · PySpark
+
+> 6+ years building reliable, cost-efficient data platforms. Databricks Certified Data Engineer **Professional**.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=githubpages&logoColor=white)](https://souvind.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/souvind-sajeev)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:souvind.souvi@gmail.com)
-[![Phone](https://img.shields.io/badge/Phone-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+919946591679)
 
-## 🚀 Data & AI Engineer | Cloud Enthusiast | Problem Solver
-
-> *Transforming raw data into actionable insights with 6+ years of expertise in cloud data engineering*
+I build ETL/ELT pipelines, lakehouse solutions and streaming applications. Right now I work on credit card billing data and **Databricks Genie agents** that let business users ask questions in plain language.
 
 ---
 
-## 💼 About Me
+## 🎯 Impact at a Glance
 
-I'm a **Microsoft and Databricks Certified Data Engineer** with extensive experience in designing and implementing scalable data solutions. Currently working at **Capgemini** for **Mercedes-Benz**, I specialize in building robust data pipelines, optimizing cloud infrastructure, and driving data-driven decision making.
-
-### 🎯 Key Achievements
-- 🏆 **50% increase** in data accessibility through data lake implementation
-- 📈 **30% improvement** in data accuracy via enhanced ETL processes
-- ⚡ **47% reduction** in manual data handling through automation
-- 💰 **33% cost reduction** by migrating 3+ TB data to cloud
-- 🔧 **32% faster** query response times through performance tuning
+| Result | How |
+| --- | --- |
+| **30+ pipelines** | Batch and streaming, improving data flow efficiency by 27% |
+| **33% lower infrastructure costs** | Migrated 3+ TB of data to the cloud |
+| **47% less manual work** | Automated ETL processes |
+| **32% faster queries** | Performance tuning |
 
 ---
 
-## 🛠️ Technical Arsenal
+## 🛠️ Tech Stack
 
-### Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white)
-
-### Cloud & Data Platforms
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D0?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-003366?style=for-the-badge)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D0?style=for-the-badge)
+![Data Factory](https://img.shields.io/badge/Azure_Data_Factory-0089D0?style=for-the-badge)
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
-
-### Tools & Technologies
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
-## 💼 Professional Experience
+## 💼 Experience
 
 ### 🏢 KPMG | *Data Engineer*
-**Dec 2025 - Present** | *Client: Goldmansachs, Vanguard*
+**Dec 2025 - Present** | *Client: Financial Services*
 
 - 🔧 Build end-to-end ETL pipelines for credit card billing data
-- 🤖 Create Databricks Genie agents for natural-language data questions
-- 🔄 Automate Genie agent setup and maintenance across use cases
-- 📊 Define billing KPIs and metrics for business stakeholders
-- ✅ Apply validation and quality checks across pipeline stages
-- ⚡ Optimize pipeline and query performance for timely reporting
+- 🤖 Create Databricks Genie agents and automate their setup and maintenance
+- 📊 Define billing KPIs and metrics with business stakeholders
+- ✅ Apply data quality checks and tune pipeline performance
 
-### 🏢 **Capgemini Technology Services** | *Data Engineer* 
+### 🏢 Capgemini Technology Services | *Data Engineer*
 **Sept 2024 - Oct 2025** | *Client: Mercedes-Benz*
-- 🔧 Developed 30+ data pipelines improving efficiency by 27%
-- 📊 Managed 1.5M+ records database with 99.9% uptime
-- ☁️ Led cloud migration reducing infrastructure costs by 33%
-- 🤖 Implemented CI/CD pipelines for automated deployments
 
-### 🏢 **Tata Consultancy Services** | *Data Engineer*
+- 🔧 Designed 30+ data pipelines, improving data flow efficiency by 27%
+- ☁️ Migrated 3+ TB to the cloud, reducing infrastructure costs by 33%
+- 🎯 Reduced errors by 22% with automated cleansing
+- ⚡ Improved query response time by 32%
+- 🚀 Implemented CI/CD pipelines and managed a 1.5M+ record database with 99.9% uptime
+
+### 🏢 Tata Consultancy Services | *Data Engineer*
 **Feb 2020 - Feb 2024** | *Client: HP, Westpac Banking Corporation*
-- 🎯 Enhanced data quality reducing errors by 22%
-- 💡 Optimized query performance by 32%
-- 🏆 Received client appreciation for 30% cost optimization
-- 🔄 Built robust ETL processes and data integration solutions
+
+- ☁️ Delivered Azure solutions with Data Factory, Databricks, Synapse and Snowflake
+- 🏆 Achieved 30% cost optimization and earned client appreciation
+- 🔄 Built data integrations, batch pipelines and T-SQL procedures
+
+---
+
+## 🚀 Featured Projects
+
+### 📊 Real-time Data Pipeline
+Streaming and ETL pipeline with automated quality checks.
+**Stack:** Azure Data Factory, Databricks, PySpark, Delta Lake, Kafka
+
+### 🏎️ Formula One Analytics Platform
+Race data pipeline with dashboards and historical trend analysis.
+**Stack:** Python, Databricks, Power BI, Azure Synapse
+
+### 💼 Job Market Intelligence System
+Collects 10K+ job listings, processes them with Airflow and presents insights in Streamlit.
+**Stack:** Python, SQL Server, SQLite, Airflow, Streamlit
 
 ---
 
@@ -82,84 +92,30 @@ I'm a **Microsoft and Databricks Certified Data Engineer** with extensive experi
 - 📜 **Microsoft Certified: Azure Data Engineer Associate (DP-203)**
 - ☁️ **Microsoft Certified: Azure Fundamentals (AZ-900)**
 - 🧠 **Claude Certified Architect - Foundations**
-- ⭐ **Databricks Lakehouse Fundamentals Accreditation**
-- 🎓 **HackerRank Advanced SQL & Python (Basic) Certifications**
-- 🗄️ **SQL Bootcamp Certification**
-- 🌱 **Introduction to Generative AI by Google**
+
+<details>
+<summary>More certifications</summary>
+
+- Databricks Lakehouse Fundamentals Accreditation
+- HackerRank Advanced SQL & Python (Basic)
+- SQL Bootcamp Certification
+- Introduction to Generative AI by Google
+
+</details>
 
 ---
 
-## 🚀 Featured Projects
+## 🏆 Awards
 
-### 📊 **Real-time Data Pipeline Architecture**
-- Built scalable ETL pipelines processing TB-scale data
-- Implemented real-time streaming with Kafka and Spark
-- Achieved 99.9% data accuracy with automated quality checks
-- **Tech Stack:** Azure Data Factory, Databricks, PySpark, Delta Lake
-
-### 🏎️ **Formula One Analytics Platform**
-- Developed comprehensive F1 data analysis pipeline
-- Created interactive dashboards for race insights
-- Implemented historical trend analysis and predictions
-- **Tech Stack:** Python, Databricks, Power BI, Azure Synapse
-
-### 💼 **Job Market Intelligence System**
-- Scraped 10K+ job listings using Python automation
-- Built ETL pipeline with Airflow for data processing
-- Created Streamlit dashboard for market insights
-- **Tech Stack:** Python, SQLite, SQL Server, Streamlit, Airflow
+- Client Appreciation Award, Westpac Banking Corporation
+- Shining Star Award, Capgemini
+- Best Team of the Quarter, Best Team Player, Innovation and Spot Awards
+- Certificate of Excellence
 
 ---
 
-## 🎯 What I'm Working On
+## 🌱 Currently Exploring
 
-- 🔬 Exploring **Generative AI** applications in data engineering
-- 📚 Advancing skills in **MLOps** and **DataOps** practices
-- 🌟 Contributing to open-source data engineering tools
-- 📖 Sharing knowledge through technical blogs and presentations
+Generative AI in data engineering, MLOps and DataOps.
 
----
-
-## 📈 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=souvind&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=souvind&layout=compact&theme=radical)
-
----
-
-## 🏆 Awards & Recognition
-
-- 🥇 **Best Team of the Quarter Award**
-- 👨‍💻 **Client Appreciation Award** from Westpac Banking Corporation
-- ⚡ **Spot Award** for Quick Problem-Solving
-- 🤝 **Best Team Player Award**
-- 💡 **Innovation Award** for Workflow Improvements
-- ⭐ **Shining Star Award** from Capgemini
-- 📜 **Certificate of Excellence**
-
----
-
-## 📫 Let's Connect!
-
-I'm always excited to discuss data engineering challenges, cloud architectures, or potential collaborations. Feel free to reach out!
-
-- 📧 **Email:** [souvind.souvi@gmail.com](mailto:souvind.souvi@gmail.com)
-- 📱 **Phone:** +91-9946591679
-- 💼 **LinkedIn:** [Connect with me](https://linkedin.com/in/souvind-nk)
-- 📍 **Location:** Kerala, India
-
----
-
-## 🎯 Fun Facts
-
-- 🚗 Currently working on cutting-edge automotive data solutions at Mercedes-Benz
-- 📊 Processed over 5TB of data in production environments
-- 🎓 Graduated with 8.12/10 GPA in Computer Science Engineering
-- 🌟 Active participant in hackathons and tech conferences
-- ☁️ Cloud cost optimization specialist - saved companies 30%+ on infrastructure
-
----
-
-*"Data is the new oil, but like oil, it's valuable only when refined."* - Let's refine your data together! 🛠️
-
-![Visitor Count](https://komarev.com/ghpvc/?username=souvind&color=brightgreen)
+📫 **Open to Data and AI Engineering conversations:** [souvind.souvi@gmail.com](mailto:souvind.souvi@gmail.com)

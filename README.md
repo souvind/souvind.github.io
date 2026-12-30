@@ -48,8 +48,18 @@ I'm a **Microsoft and Databricks Certified Data Engineer** with extensive experi
 
 ## 💼 Professional Experience
 
+### 🏢 KPMG | *Data Engineer*
+**Dec 2025 - Present** | *Client: Financial Services*
+
+- 🔧 Build end-to-end ETL pipelines for credit card billing data
+- 🤖 Create Databricks Genie agents for natural-language data questions
+- 🔄 Automate Genie agent setup and maintenance across use cases
+- 📊 Define billing KPIs and metrics for business stakeholders
+- ✅ Apply validation and quality checks across pipeline stages
+- ⚡ Optimize pipeline and query performance for timely reporting
+
 ### 🏢 **Capgemini Technology Services** | *Data Engineer* 
-**Sept 2024 - Present** | *Client: Mercedes-Benz*
+**Sept 2024 - Oct 2025** | *Client: Mercedes-Benz*
 - 🔧 Developed 30+ data pipelines improving efficiency by 27%
 - 📊 Managed 1.5M+ records database with 99.9% uptime
 - ☁️ Led cloud migration reducing infrastructure costs by 33%
